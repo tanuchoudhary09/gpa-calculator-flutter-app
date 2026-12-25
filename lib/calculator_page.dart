@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import 'api_service.dart';
 import 'course_row.dart';
 
-// One page used for both tabs. isCgpa is sent through the constructor.
 class CalculatorPage extends StatefulWidget {
   const CalculatorPage({super.key, required this.isCgpa});
 
@@ -19,7 +18,7 @@ class _CalculatorPageState extends State<CalculatorPage> {
   final TextEditingController prevCredits = TextEditingController();
 
   bool isLoading = false;
-  Map<String, dynamic>? result; // null = nothing calculated yet
+  Map<String, dynamic>? result; 
 
   @override
   void dispose() {
