@@ -40,8 +40,8 @@ class _MyHomePageState extends State<MyHomePage> {
       appBar: AppBar(title: const Text('GPA Calculator'), centerTitle: true),
       body: SafeArea(
         child: currentIndex == 0
-            ? const CalculatorPage(isCgpa: false)
-            : const CalculatorPage(isCgpa: true),
+            ? const CalculatorPage(key: ValueKey('sgpa'), isCgpa: false)
+            : const CalculatorPage(key: ValueKey('cgpa'), isCgpa: true),
       ),
       bottomNavigationBar: NavigationBar(
         destinations: const [
